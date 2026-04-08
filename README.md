@@ -1,4 +1,4 @@
-# 🏥 ProDesk Capstone – Hospital Management System (HMS)
+# 🏥 ProDesk Capstone – Patient and Doctor Management System
 
 ## 📌 Project Overview
 
